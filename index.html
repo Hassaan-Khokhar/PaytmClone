@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Paytm: Secure & Fast UPI Payment App</title>
+</head>
+
+<body>
+    <div class="wrapper w-full min-h-screen bg-body">
+        <!-- navbar -->
+        <header class="w-full z-50 h-16 bg-white flex items-center justify-between lg:px-10 shadow-md sticky top-0">
+            <div class="flex justify-start items-center gap-2">
+                <img class="w-5 lg:hidden ml-3" src="assets/3-bars.svg" alt="">
+                <img class="w-40 cursor-pointer" src="assets/asset 0.svg" alt="">
+            </div>
+            <div class="hidden lg:flex lg:justify-between lg:items-center">
+                <div class="flex cursor-default justify-center items-center gap-2 hover:bg-slate-100 p-2 rounded-lg">
+                    <p class="text-sm font-bold ">Recharge & Bills</p>
+                    <img class="w-2 mt-1.5 rotate-90" src="assets/right-arrow.png" alt="">
+                </div>
+                <div class="flex cursor-default justify-center items-center gap-2 hover:bg-slate-100 p-2 rounded-lg">
+                    <p class="text-sm font-bold tracking-wide">Ticket Booking</p>
+                    <img class="w-2 mt-1.5 rotate-90" src="assets/right-arrow.png" alt="">
+                </div>
+                <div class="flex cursor-default justify-center items-center gap-2 hover:bg-slate-100 p-2 rounded-lg">
+                    <p class="text-sm font-bold tracking-wide">Payments & Services</p>
+                    <img class="w-2 mt-1.5 rotate-90" src="assets/right-arrow.png" alt="">
+                </div>
+                <div class="flex cursor-default justify-center items-center gap-2 hover:bg-slate-100 p-2 rounded-lg">
+                    <p class="text-sm font-bold tracking-wide">Paytm for Business</p>
+                    <img class="w-2 mt-1.5 rotate-90" src="assets/right-arrow.png" alt="">
+                </div>
+                <div
+                    class="flex cursor-default justify-center items-center gap-2 hover:bg-slate-100 p-2 rounded-lg mr-7">
+                    <p class="text-sm font-bold tracking-wide">Company</p>
+                    <img class="w-2 mt-1.5 rotate-90" src="assets/right-arrow.png" alt="">
+                </div>
+                <div class="flex cursor-default justify-center items-center gap-2 hover:bg-slate-100 p-2 rounded-lg">
+                    <img class="w-3 h-4" src="assets/download.png" alt="">
+                    <p class="text-sm text-btn-signin font-bold">Download App</p>
+                </div>
+            </div>
+            <button
+                class="mr-3 flex justify-start items-center min-w-28 gap-3 bg-btn-signin group hover:bg-btn-signup text-white text-sm font-semibold p-0.5 rounded-3xl cursor-pointer">
+                <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle class="group-hover:fill-btn-signin" cx="17" cy="17" r="17" fill="#00baf2" />
+                    <circle cx="17" cy="14.7331" r="7.93333" fill="white" />
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M4.07898 28.048C6.58399 23.4894 11.4312 20.3999 16.9999 20.3999C22.5687 20.3999 27.4159 23.4894 29.9209 28.048C26.8029 31.691 22.1711 33.9999 16.9999 33.9999C11.8288 33.9999 7.19693 31.691 4.07898 28.048Z"
+                        fill="white" />
+                </svg>
+                <p>Sign In</p>
+            </button>
+        </header>
+        <!-- Smily -->
+        <section class="hidden sm:flex justify-center items-center w-full py-2 bg-smiley">
+            <span class="font-semibold">No wallet KYC required</span>
+            <span class="text-xl"> 😊 </span>
+            <span class="whitespace-pre">to pay using UPI on Paytm. </span>
+            <span class="font-semibold cursor-pointer"> Learn more. </span>
+        </section>
+        <!-- payment app -->
+        <section class="w-full py-12 flex justify-end items-center">
+            <div
+                class="flex flex-col justify-center items-center gap-3 sm:flex sm:flex-row sm:justify-between sm:items-center w-full sm:w-[95%] md:w-[90%] lg:w-4/5">
+                <div class="w-full flex flex-col justify-center items-start gap-8 pl-4 sm:pl-0">
+                    <img class="w-20 hidden sm:block" src="assets/asset 2.avif" alt="">
+                    <div
+                        class="w-[90%] sm:w-[70%] lg:w-3/6 flex flex-col justify-center items-center sm:items-start gap-3">
+                        <h3 class="text-4xl font-bold">India's Most-loved Payment App</h3>
+                        <p class="text-sm text-justify">Recharge & pay bills, book flights & movie tickets, open saving
+                            account, invest in stocks and
+                            mutual funds, and do a lot more.</p>
+                    </div>
+                    <button
+                        class="flex justify-start items-center gap-1.5 cursor-pointer bg-black text-white h-10 px-6 rounded-3xl border border-black hover:bg-white hover:text-black group">
+                        <p class="text-md">Download Paytm App</p>
+                        <svg fill="white" class="w-5 group-hover:fill-black" xmlns="http://www.w3.org/2000/svg" x="0px"
+                            y="0px" width="100" height="100" viewBox="0 0 50 50">
+                            <path
+                                d="M 44.527344 34.75 C 43.449219 37.144531 42.929688 38.214844 41.542969 40.328125 C 39.601563 43.28125 36.863281 46.96875 33.480469 46.992188 C 30.46875 47.019531 29.691406 45.027344 25.601563 45.0625 C 21.515625 45.082031 20.664063 47.03125 17.648438 47 C 14.261719 46.96875 11.671875 43.648438 9.730469 40.699219 C 4.300781 32.429688 3.726563 22.734375 7.082031 17.578125 C 9.457031 13.921875 13.210938 11.773438 16.738281 11.773438 C 20.332031 11.773438 22.589844 13.746094 25.558594 13.746094 C 28.441406 13.746094 30.195313 11.769531 34.351563 11.769531 C 37.492188 11.769531 40.8125 13.480469 43.1875 16.433594 C 35.421875 20.691406 36.683594 31.78125 44.527344 34.75 Z M 31.195313 8.46875 C 32.707031 6.527344 33.855469 3.789063 33.4375 1 C 30.972656 1.167969 28.089844 2.742188 26.40625 4.78125 C 24.878906 6.640625 23.613281 9.398438 24.105469 12.066406 C 26.796875 12.152344 29.582031 10.546875 31.195313 8.46875 Z">
+                            </path>
+                        </svg>
+                        <svg fill="white" class="w-4.5 group-hover:fill-black" xmlns="http://www.w3.org/2000/svg"
+                            x="0px" y="0px" width="100" height="100" viewBox="0 0 50 50">
+                            <path
+                                d="M 7.125 2 L 28.78125 23.5 L 34.71875 17.5625 L 8.46875 2.40625 C 8.03125 2.152344 7.5625 2.011719 7.125 2 Z M 5.3125 3 C 5.117188 3.347656 5 3.757813 5 4.21875 L 5 46 C 5 46.335938 5.070313 46.636719 5.1875 46.90625 L 27.34375 24.90625 Z M 36.53125 18.59375 L 30.1875 24.90625 L 36.53125 31.1875 L 44.28125 26.75 C 45.382813 26.113281 45.539063 25.304688 45.53125 24.875 C 45.519531 24.164063 45.070313 23.5 44.3125 23.09375 C 43.652344 22.738281 38.75 19.882813 36.53125 18.59375 Z M 28.78125 26.3125 L 6.9375 47.96875 C 7.300781 47.949219 7.695313 47.871094 8.0625 47.65625 C 8.917969 47.160156 26.21875 37.15625 26.21875 37.15625 L 34.75 32.25 Z">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+                <div>
+                    <img class="w-full sm:w-[500px] pl-[25%] pt-10 sm:pl-0 sm:pt-0" src="assets/asset 3.avif" alt="">
+                </div>
+            </div>
+        </section>
+        <!-- Recharge, pay bills / book & buy -->
+        <section class="w-full text-white">
+            <div class="w-full py-8 bg-btn-signup flex justify-center items-center">
+                <div class="min-w-4/6">
+                    <div class="flex flex-col justify-center items-start gap-7 w-full">
+                        <h4 class="text-2xl font-bold">Recharge & Pay Bills on Paytm.</h4>
+                        <div class="flex flex-col md:flex-row md:gap-4 justify-between items-center w-full">
+                            <div
+                                class="w-[75%] md:w-24 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-lightNilla transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 4.png" alt="">
+                                <p class="text-sm">
+                                    Recharge Prepaid Mobile
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-24 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-lightNilla transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 5.png" alt="">
+                                <p class="text-sm">
+                                    Pay Electricity Bill
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-24 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-lightNilla transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 6.png" alt="">
+                                <p class="text-sm">
+                                    Recharge DTH Connection
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-24 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-lightNilla transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 7.png" alt="">
+                                <p class="text-sm">
+                                    Book Gas Cylinder
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-24 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-lightNilla transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 8.png" alt="">
+                                <p class="text-sm">
+                                    Pay Broadband & Landline Bill
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-24 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-lightNilla transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 9.png" alt="">
+                                <p class="text-sm">
+                                    Pay Education Fee
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-24 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-lightNilla transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 10.png" alt="">
+                                <p class="text-sm">
+                                    All Payment Services
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full py-8 bg-btn-signin flex justify-center items-center">
+                <div class="min-w-4/6">
+                    <div class="flex flex-col justify-center items-start gap-7 w-full">
+                        <h4 class="text-2xl font-bold">Book & Buy on Paytm.</h4>
+                        <div class="flex flex-col md:flex-row md:gap-2.5 justify-between items-center w-full">
+                            <div
+                                class="w-[75%] md:w-28 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-darkNillaHover transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 11.png" alt="">
+                                <p class="text-sm">
+                                    Movie Tickets
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-28 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-darkNillaHover transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 12.png" alt="">
+                                <p class="text-sm">
+                                    Flight Tickets
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-24 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-darkNillaHover transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 13.png" alt="">
+                                <p class="text-sm">
+                                    Bus Tickets
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-28 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-darkNillaHover transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 14.avif" alt="">
+                                <p class="text-sm">
+                                    Train Tickets
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-28 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-darkNillaHover transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 15.png" alt="">
+                                <p class="text-sm">
+                                    Buy Insurance
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-28 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-darkNillaHover transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 16.png" alt="">
+                                <p class="text-sm">
+                                    International Flights
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                            <div
+                                class="w-[75%] md:w-32 flex flex-row md:flex-col justify-start gap-4 items-center md:justify-center md:items-start md:gap-2 hover:bg-darkNillaHover transition-all pl-1 py-2 rounded-xl">
+                                <img class="w-[50px]" src="assets/asset 17.webp" alt="">
+                                <p class="text-sm">
+                                    Invest in Stocks
+                                    <svg class="inline -rotate-90 w-3.5" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Paytm Payment Instruments -->
+        <section class="w-full bg-offwhite flex flex-col justify-center items-center gap-6 py-10">
+            <div class="w-4/5 sm:w-[95%] md:w-[85%] lg:w-[75%] xl:w-3/5">
+                <h3 class="text-3xl font-bold">Paytm Payment Instruments</h3>
+            </div>
+            <div
+                class="w-4/5 flex-col sm:w-[95%] md:w-[85%] sm:py-0 py-8 lg:w-[75%] xl:w-3/5 flex sm:flex-row sm:justify-between items-center bg-white rounded-lg">
+                <div class="flex flex-col justify-center items-start gap-4 sm:py-16 px-8">
+                    <div class="flex justify-start items-center gap-3">
+                        <img class="w-3/12" src="assets/asset 18.png" alt="">
+                        <p class="text-sm font-bold">Paytm <br> Wallet</p>
+                    </div>
+                    <h4 class="text-2xl font-bold w-[95%]">The Fastest Way to Pay In-store & Online.</h4>
+                    <p class="w-[95%] sm:w-[130%] text-sm text-justify">Load up your Paytm wallet for free and make
+                        Payments in a
+                        jiffy at over 21 million stores, websites and apps.</p>
+                    <button
+                        class="flex justify-start items-center gap-1.5 cursor-pointer bg-black text-white h-10 px-6 rounded-3xl border border-black hover:bg-white hover:text-black group">
+                        <p class="text-md">Download the App</p>
+                        <svg fill="white" class="w-5 group-hover:fill-black" xmlns="http://www.w3.org/2000/svg" x="0px"
+                            y="0px" width="100" height="100" viewBox="0 0 50 50">
+                            <path
+                                d="M 44.527344 34.75 C 43.449219 37.144531 42.929688 38.214844 41.542969 40.328125 C 39.601563 43.28125 36.863281 46.96875 33.480469 46.992188 C 30.46875 47.019531 29.691406 45.027344 25.601563 45.0625 C 21.515625 45.082031 20.664063 47.03125 17.648438 47 C 14.261719 46.96875 11.671875 43.648438 9.730469 40.699219 C 4.300781 32.429688 3.726563 22.734375 7.082031 17.578125 C 9.457031 13.921875 13.210938 11.773438 16.738281 11.773438 C 20.332031 11.773438 22.589844 13.746094 25.558594 13.746094 C 28.441406 13.746094 30.195313 11.769531 34.351563 11.769531 C 37.492188 11.769531 40.8125 13.480469 43.1875 16.433594 C 35.421875 20.691406 36.683594 31.78125 44.527344 34.75 Z M 31.195313 8.46875 C 32.707031 6.527344 33.855469 3.789063 33.4375 1 C 30.972656 1.167969 28.089844 2.742188 26.40625 4.78125 C 24.878906 6.640625 23.613281 9.398438 24.105469 12.066406 C 26.796875 12.152344 29.582031 10.546875 31.195313 8.46875 Z">
+                            </path>
+                        </svg>
+                        <svg fill="white" class="w-4.5 group-hover:fill-black" xmlns="http://www.w3.org/2000/svg"
+                            x="0px" y="0px" width="100" height="100" viewBox="0 0 50 50">
+                            <path
+                                d="M 7.125 2 L 28.78125 23.5 L 34.71875 17.5625 L 8.46875 2.40625 C 8.03125 2.152344 7.5625 2.011719 7.125 2 Z M 5.3125 3 C 5.117188 3.347656 5 3.757813 5 4.21875 L 5 46 C 5 46.335938 5.070313 46.636719 5.1875 46.90625 L 27.34375 24.90625 Z M 36.53125 18.59375 L 30.1875 24.90625 L 36.53125 31.1875 L 44.28125 26.75 C 45.382813 26.113281 45.539063 25.304688 45.53125 24.875 C 45.519531 24.164063 45.070313 23.5 44.3125 23.09375 C 43.652344 22.738281 38.75 19.882813 36.53125 18.59375 Z M 28.78125 26.3125 L 6.9375 47.96875 C 7.300781 47.949219 7.695313 47.871094 8.0625 47.65625 C 8.917969 47.160156 26.21875 37.15625 26.21875 37.15625 L 34.75 32.25 Z">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="flex justify-end items-center">
+                    <img class="w-[70%] sm:m-0 pt-8 sm:pt-0 m-auto" src="assets/asset 19.webp" alt="">
+                </div>
+            </div>
+            <div
+                class="w-4/5 flex-col sm:w-[95%] md:w-[85%] sm:py-0 py-8 lg:w-[75%] xl:w-3/5 flex sm:flex-row sm:justify-between items-center bg-white rounded-lg">
+                <div class="flex flex-col justify-center items-start gap-4 py-16 px-8">
+                    <div class="flex justify-start items-center gap-3">
+                        <img class="w-3/12" src="assets/asset 20.png" alt="">
+                        <p class="text-sm font-bold">UPI Money <br> Transfer</p>
+                    </div>
+                    <h4 class="text-2xl font-bold w-[95%]">Pay anyone directly from your bank account.</h4>
+                    <p class="w-[100%] text-sm">Pay anyone, everywhere. Make contactless & secure payments in-stores or
+                        online using Paytm Wallet or Directly from your Bank Account. Plus, send and receive money from
+                        anyone.</p>
+                    <button
+                        class="flex justify-start items-center gap-1.5 cursor-pointer bg-black text-white h-10 px-6 rounded-3xl border border-black hover:bg-white hover:text-black group">
+                        <p class="text-md">Download the App</p>
+                        <svg fill="white" class="w-5 group-hover:fill-black" xmlns="http://www.w3.org/2000/svg" x="0px"
+                            y="0px" width="100" height="100" viewBox="0 0 50 50">
+                            <path
+                                d="M 44.527344 34.75 C 43.449219 37.144531 42.929688 38.214844 41.542969 40.328125 C 39.601563 43.28125 36.863281 46.96875 33.480469 46.992188 C 30.46875 47.019531 29.691406 45.027344 25.601563 45.0625 C 21.515625 45.082031 20.664063 47.03125 17.648438 47 C 14.261719 46.96875 11.671875 43.648438 9.730469 40.699219 C 4.300781 32.429688 3.726563 22.734375 7.082031 17.578125 C 9.457031 13.921875 13.210938 11.773438 16.738281 11.773438 C 20.332031 11.773438 22.589844 13.746094 25.558594 13.746094 C 28.441406 13.746094 30.195313 11.769531 34.351563 11.769531 C 37.492188 11.769531 40.8125 13.480469 43.1875 16.433594 C 35.421875 20.691406 36.683594 31.78125 44.527344 34.75 Z M 31.195313 8.46875 C 32.707031 6.527344 33.855469 3.789063 33.4375 1 C 30.972656 1.167969 28.089844 2.742188 26.40625 4.78125 C 24.878906 6.640625 23.613281 9.398438 24.105469 12.066406 C 26.796875 12.152344 29.582031 10.546875 31.195313 8.46875 Z">
+                            </path>
+                        </svg>
+                        <svg fill="white" class="w-4.5 group-hover:fill-black" xmlns="http://www.w3.org/2000/svg"
+                            x="0px" y="0px" width="100" height="100" viewBox="0 0 50 50">
+                            <path
+                                d="M 7.125 2 L 28.78125 23.5 L 34.71875 17.5625 L 8.46875 2.40625 C 8.03125 2.152344 7.5625 2.011719 7.125 2 Z M 5.3125 3 C 5.117188 3.347656 5 3.757813 5 4.21875 L 5 46 C 5 46.335938 5.070313 46.636719 5.1875 46.90625 L 27.34375 24.90625 Z M 36.53125 18.59375 L 30.1875 24.90625 L 36.53125 31.1875 L 44.28125 26.75 C 45.382813 26.113281 45.539063 25.304688 45.53125 24.875 C 45.519531 24.164063 45.070313 23.5 44.3125 23.09375 C 43.652344 22.738281 38.75 19.882813 36.53125 18.59375 Z M 28.78125 26.3125 L 6.9375 47.96875 C 7.300781 47.949219 7.695313 47.871094 8.0625 47.65625 C 8.917969 47.160156 26.21875 37.15625 26.21875 37.15625 L 34.75 32.25 Z">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="flex justify-end items-center">
+                    <img class="w-[80%] sm:m-0 pt-8 sm:pt-0 m-auto" src="assets/asset 21.webp" alt="">
+                </div>
+            </div>
+            <div
+                class="w-4/5 flex-col sm:w-[95%] md:w-[85%] sm:py-0 py-8 lg:w-[75%] xl:w-3/5 flex sm:flex-row sm:justify-between items-center bg-white rounded-lg">
+                <div class="flex flex-col justify-center items-start gap-4 py-16 px-8">
+                    <div class="flex justify-start items-center gap-3">
+                        <img class="w-4/12" src="assets/asset 22.webp" alt="">
+                    </div>
+                    <h4 class="text-2xl font-bold w-[95%]">Want it? <br> No more waiting for it.</h4>
+                    <p class="w-[105%] text-sm">With Paytm Postpaid, your wishlist doesn't have to be on the waitlist.
+                        Shop for the things you want you want today and pay for them next month</p>
+                    <button
+                        class="relative flex justify-start items-center gap-1 cursor-pointer bg-btn-signin text-white h-10 px-4 rounded-3xl hover:bg-btn-signup group">
+                        <p class="text-md">Learn More</p>
+                        <svg class="inline -rotate-90 w-5 transition-all group-hover:translate-x-2" width="24"
+                            height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                        <div
+                            class="absolute after:content-[''] bg-white w-2.5 h-[2px] mt-[1px] translate-x-24 scale-0 group-hover:scale-100">
+                        </div>
+                    </button>
+                </div>
+                <div class="flex justify-end items-center">
+                    <img class="w-[80%] sm:m-0 pt-8 sm:pt-0 m-auto" src="assets/asset 23.webp" alt="">
+                </div>
+            </div>
+            <div
+                class="w-4/5 sm:w-[95%] md:w-[85%] lg:w-[75%] xl:w-3/5 flex flex-col sm:gap-0 gap-6 sm:flex-row sm:justify-between items-center rounded-lg">
+                <div class="w-[95%] sm:w-[48%] bg-white rounded-lg px-6 flex flex-col justify-start items-start gap-2">
+                    <img class="w-5/12 pb-2 pt-24" src="assets/asset 24.png" alt="">
+                    <h3 class="text-3xl font-bold">Unlimited Cashback Every time</h3>
+                    <p class="text-md">Paytm HDFC Bank Select Credit Card. A card with assured Cashback and incredible
+                        offers.</p>
+                    <img class="pt-8" src="assets/asset 25.webp" alt="">
+                </div>
+                <div class="w-[95%] sm:w-[48%] bg-white rounded-lg px-6 flex flex-col justify-start items-start gap-2">
+                    <img class="w-5/12 pb-2 pt-24" src="assets/asset 26.png" alt="">
+                    <h3 class="text-3xl font-bold">India's Most Sincere Credit Card</h3>
+                    <p class="text-md">Paytm SBI Card SELECT - with intelligent Features & Great Rewards that Never
+                        Expire</p>
+                    <img class="pt-8" src="assets/asset 27.webp" alt="">
+                </div>
+            </div>
+        </section>
+        <!-- Financial Services by Paytm -->
+        <section class="flex flex-col justify-center items-center bg-white py-16">
+            <div class="w-4/5 sm:w-[95%] md:w-[85%] lg:w-[75%] xl:w-3/5">
+                <h3 class="text-3xl font-bold">Financial Services by Paytm</h3>
+            </div>
+            <div
+                class="w-4/5 flex-col sm:w-[95%] md:w-[85%] sm:py-0 py-8 lg:w-[75%] xl:w-3/5 flex sm:flex-row sm:justify-between items-center bg-white rounded-lg">
+                <div class="flex flex-col justify-center items-start gap-5">
+                    <div class="flex justify-start items-center gap-3">
+                        <img class="w-1/3" src="assets/asset 28.png" alt="">
+                    </div>
+                    <h4 class="text-2xl font-bold w-[95%]">India's most sincere bank</h4>
+                    <p class="w-[95%] md:w-[85%] text-sm">Paytm Payment Bank offers secure, transparent and risk-free
+                        banking at your
+                        fingertips. With instant account opening, virtual depit card and zero balance requiements,
+                        experience the future of banking today.</p>
+                    <button
+                        class="relative flex justify-start items-center gap-1 cursor-pointer bg-btn-signin text-white h-10 px-4 rounded-3xl hover:bg-btn-signup group">
+                        <p class="text-md">Learn More</p>
+                        <svg class="inline -rotate-90 w-5 transition-all group-hover:translate-x-2" width="24"
+                            height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                        <div
+                            class="absolute after:content-[''] bg-white w-2.5 h-[2px] mt-[1px] translate-x-24 scale-0 group-hover:scale-100">
+                        </div>
+                    </button>
+                </div>
+                <div class="flex justify-end items-center">
+                    <img class="w-[70%] md:w-[90%] sm:m-0 pt-8 sm:pt-0 m-auto" src="assets/asset 29.webp" alt="">
+                </div>
+            </div>
+        </section>
+        <!-- Hill image as Background -->
+        <section class="relative w-full flex justify-center items-center py-16 overflow-hidden">
+            <img class="absolute w-full left-0 right-0 bottom-0 top-0 z-0" src="assets/asset 32.avif" alt="">
+            <div
+                class="w-4/5 sm:w-[95%] md:w-[85%] lg:w-[75%] xl:w-3/5 flex flex-col sm:flex-row sm:justify-between items-center gap-24 z-10">
+                <div class="flex justify-start items-center sm:w-1/2">
+                    <img class="w-4/5 m-auto sm:m-0 sm:w-full" src="assets/asset 31.webp" alt="">
+                </div>
+                <div class="sm:w-1/2 flex flex-col justify-end items-start gap-5">
+                    <div class="flex justify-start items-center gap-3">
+                        <img class="w-1/3" src="assets/asset 30.webp" alt="">
+                    </div>
+                    <h4 class="text-2xl font-bold w-[95%] lg:w-[76%]">Build Long-term Wealth & Achieve your Goals.</h4>
+                    <p class="w-[95%] md:w-[105%] text-sm">Investing on Paytm Money is transparent, low cost and
+                        comission free.
+                        Buy
+                        stocks & mutual funds that can help you create wealth & realise your dreams.</p>
+                    <button
+                        class="relative flex justify-start items-center gap-1 cursor-pointer bg-btn-signin text-white h-10 px-4 rounded-3xl hover:bg-btn-signup group">
+                        <p class="text-md">Learn More</p>
+                        <svg class="inline -rotate-90 w-5 transition-all group-hover:translate-x-2" width="24"
+                            height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                        <div
+                            class="absolute after:content-[''] bg-white w-2.5 h-[2px] mt-[1px] translate-x-24 scale-0 group-hover:scale-100">
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Insurance made easy -->
+        <section class="flex justify-center items-center bg-white">
+            <div
+                class="w-4/5 sm:w-[95%] md:w-[85%] lg:w-[75%] xl:w-3/5 flex flex-col sm:flex-row sm:justify-between items-center rounded-lg">
+                <div class="flex flex-col justify-center items-start gap-4 py-16 sm:px-8">
+                    <div class="flex justify-start items-center gap-3">
+                        <img class="w-1/3" src="assets/asset 33.webp" alt="">
+                    </div>
+                    <h4 class="text-2xl font-bold w-[95%]">Insurance made easy.</h4>
+                    <p class="sm:w-[87%] text-sm">Buying insurance doesn't have to be tedious, time- consuming &
+                        confusing.
+                        Paytm insurance removes the worry of getting insured by making it simple, convenient & easy to
+                        understand.</p>
+                    <button
+                        class="relative flex justify-start items-center gap-1 cursor-pointer bg-btn-signin text-white h-10 px-4 rounded-3xl hover:bg-btn-signup group">
+                        <p class="text-md">Learn More</p>
+                        <svg class="inline -rotate-90 w-5 transition-all group-hover:translate-x-2" width="24"
+                            height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                        <div
+                            class="absolute after:content-[''] bg-white w-2.5 h-[2px] mt-[1px] translate-x-24 scale-0 group-hover:scale-100">
+                        </div>
+                    </button>
+                </div>
+                <div class="flex justify-end items-center">
+                    <img class="w-4/5 m-auto pb-12 sm:pb-0 sm:m-0 sm:w-[90%]" src="assets/asset 34.webp" alt="">
+                </div>
+            </div>
+        </section>
+        <!-- Personal Loan -->
+        <section class="w-full flex justify-center items-center py-16 overflow-hidden">
+            <div
+                class="w-4/5 sm:w-[95%] md:w-[85%] lg:w-[75%] xl:w-3/5 flex flex-col sm:flex-row sm:justify-between items-center rounded-lg">
+                <div class="flex justify-start items-center sm:w-1/2">
+                    <img class="w-[70%] m-auto mb-12 sm:m-0 sm:w-[80%]" src="assets/asset 36.webp" alt="">
+                </div>
+                <div class="sm:w-1/2 flex flex-col justify-end items-start gap-5">
+                    <div class="flex justify-start items-center gap-3">
+                        <img class="w-1/3" src="assets/asset 35.png" alt="">
+                    </div>
+                    <h4 class="text-2xl font-bold w-[76%]">Get a Personal Loan in 2 Minutes.</h4>
+                    <p class="sm:w-full lg:w-[117%] text-sm">Paytm offers India's quickest multi purpose, hassle-free
+                        loan. It is
+                        100% digital, transparent and paperless.</p>
+                    <button
+                        class="relative flex justify-start items-center gap-1 cursor-pointer bg-btn-signin text-white h-10 px-4 rounded-3xl hover:bg-btn-signup group">
+                        <p class="text-md">Learn More</p>
+                        <svg class="inline -rotate-90 w-5 transition-all group-hover:translate-x-2" width="24"
+                            height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                        <div
+                            class="absolute after:content-[''] bg-white w-2.5 h-[2px] mt-[1px] translate-x-24 scale-0 group-hover:scale-100">
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Business Services by Paytm -->
+        <section class="w-full bg-white flex flex-col justify-center items-center gap-6 py-10">
+            <div class="w-4/5 sm:w-[95%] md:w-[85%] lg-w-[75%] xl:w-3/5">
+                <h3 class="text-3xl font-bold">Business Services by Paytm</h3>
+            </div>
+            <div
+                class="bg-offwhite py-8 sm:py-16 w-4/5 sm:w-[95%] md:w-[85%] lg:w-[75%] xl:w-3/5 flex flex-col sm:flex-row sm:justify-between items-center rounded-lg">
+                <div class="flex flex-col justify-center items-start gap-4 sm:py-16 px-4 sm:px-8">
+                    <h4 class="text-2xl font-bold w-[95%]">Accept payments online with ease</h4>
+                    <p class="w-full lg:w-[160%] text-sm">Grow your buisness with the payment gateway that powers
+                        India's largest
+                        brands and even the Paytm App</p>
+                    <button
+                        class="relative flex justify-start items-center gap-1 cursor-pointer bg-btn-signin text-white h-10 px-4 rounded-3xl hover:bg-btn-signup group">
+                        <p class="text-md">Learn More</p>
+                        <svg class="inline -rotate-90 w-5 transition-all group-hover:translate-x-2" width="24"
+                            height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                        <div
+                            class="absolute after:content-[''] bg-white w-2.5 h-[2px] mt-[1px] translate-x-24 scale-0 group-hover:scale-100">
+                        </div>
+                    </button>
+                </div>
+                <div class="flex justify-end items-center">
+                    <img class="w-[70%] sm:w-[60%] m-auto mt-6 sm:mt-0 sm:m-0" src="assets/asset 37.avif" alt="">
+                </div>
+            </div>
+            <div
+                class="bg-offwhite py-8 sm:py-16 w-4/5 sm:w-[95%] md:w-[85%] lg:w-[75%] xl:w-3/5 flex flex-col sm:flex-row sm:justify-between items-center rounded-lg">
+                <div class="flex flex-col justify-center items-start gap-4 py-16 px-8">
+                    <h4 class="text-2xl font-bold w-[105%]">In-shop payments powered by Paytm.</h4>
+                    <p class="w-[95%] md:w-[125%] text-sm">Millions of small and big businessess use Paytm to accept
+                        payments
+                        anywhere any time with a wide range of solutions for all kind of merchants</p>
+                    <button
+                        class="relative flex justify-start items-center gap-1 cursor-pointer bg-btn-signin text-white h-10 px-4 rounded-3xl hover:bg-btn-signup group">
+                        <p class="text-md">Learn More</p>
+                        <svg class="inline -rotate-90 w-5 transition-all group-hover:translate-x-2" width="24"
+                            height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                        <div
+                            class="absolute after:content-[''] bg-white w-2.5 h-[2px] mt-[1px] translate-x-24 scale-0 group-hover:scale-100">
+                        </div>
+                    </button>
+                </div>
+                <div class="flex justify-end items-center">
+                    <img class="w-[80%]" src="assets/asset 38.webp" alt="">
+                </div>
+            </div>
+        </section>
+        <!-- Business tools to help your business grow -->
+        <section class="w-full bg-white flex justify-center items-center gap-6 py-10">
+            <div class="flex flex-col justify-center items-start gap-4 w-4/5 sm:w-[95%] md:w-[85%] lg:w-[75%] xl:w-3/5">
+                <div>
+                    <h3 class="text-3xl font-bold w-full sm:ml-0 sm:w-[80%] lg:w-80">Business tools to help your
+                        business grow</h3>
+                </div>
+                <div class="w-full flex flex-col gap-4 sm:gap-0 sm:flex-row sm:justify-between items-center">
+                    <div
+                        class=" w-2/3 sm:w-[24%] flex flex-row justify-center items-center sm:flex-col sm:justify-start sm:items-start gap-4 sm:gap-2">
+                        <img class=" w-1/2 sm:w-full" src="assets/asset 39.webp" alt="">
+                        <h5 class="text-xl font-bold">POS Billing Software</h5>
+                        <p class="text-md hidden sm:block">Say Hello to Smart Retail Business Management</p>
+                        <span class="text-sm font-bold cursor-pointer relative group">Learn More <img
+                                class="absolute w-3 top-1.5 right-0 scale-0 group-hover:translate-x-4 transition-all group-hover:scale-100"
+                                src="assets/asset 40.svg" alt=""></span>
+                    </div>
+                    <div
+                        class=" w-2/3 sm:w-[24%] flex flex-row justify-center items-center sm:flex-col sm:justify-start sm:items-start gap-4 sm:gap-2">
+                        <img class="w-1/2 sm:w-full" src="assets/asset 41.webp" alt="">
+                        <h5 class="text-xl font-bold w-4/5">Paytm for Business App</h5>
+                        <p class="text-md hidden sm:block">Everything you need to manage your business on your phone</p>
+                        <span class="text-sm font-bold cursor-pointer relative group">Learn More <img
+                                class="absolute w-3 top-1.5 right-0 scale-0 group-hover:translate-x-4 transition-all group-hover:scale-100"
+                                src="assets/asset 40.svg" alt=""></span>
+                    </div>
+                    <div
+                        class=" w-2/3 sm:w-[24%] flex flex-row justify-center items-center sm:flex-col sm:justify-start sm:items-start gap-4 sm:gap-2">
+                        <img class="w-1/2 sm:w-full" src="assets/asset 42.webp" alt="">
+                        <h5 class="text-xl font-bold w-4/5">Advertise on Paytm</h5>
+                        <p class="text-md hidden sm:block">Grow your business by advertising on India's largest mobile
+                            business</p>
+                        <span class="text-sm font-bold cursor-pointer relative group">Learn More <img
+                                class="absolute w-3 top-1.5 right-0 scale-0 group-hover:translate-x-4 transition-all group-hover:scale-100"
+                                src="assets/asset 40.svg" alt=""></span>
+                    </div>
+                    <div
+                        class=" w-2/3 sm:w-[24%] flex flex-row justify-center items-center sm:flex-col sm:justify-start sm:items-start gap-4 sm:gap-2">
+                        <img class="w-3/5 sm:w-full" src="assets/asset 43.webp" alt="">
+                        <h5 class="text-xl font-bold w-3/5">Business Khata</h5>
+                        <p class="text-md hidden sm:block">Managing Khata made easy</p>
+                        <span class="text-sm font-bold cursor-pointer relative group">Learn More <img
+                                class="absolute w-3 top-1.5 right-0 scale-0 group-hover:translate-x-4 transition-all group-hover:scale-100"
+                                src="assets/asset 40.svg" alt=""></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Paytm money & travel section/ Bull section -->
+        <section class="py-20 flex flex-col justify-center items-center gap-24 bg-white">
+            <div
+                class="w-4/5 sm:w[95%] md:w-[85%] lg:w-[75%] xl:w-3/4 flex flex-col sm:flex-row sm:justify-between items-center gap-16">
+                <div class="md:w-[70%] flex flex-col justify-center items-start gap-2">
+                    <img class="w-2/3 pb-3" src="assets/asset 44.webp" alt="">
+                    <p class="text-sm">Get started on wealth creation journey with Zero brokerage fee & no hidden
+                        charges.</p>
+                    <span class="relative text-sm text-btn-signup group cursor-pointer">Learn More
+                        <svg class="absolute w-3 top-0.5 right-0 scale-0 group-hover:scale-100 group-hover:translate-x-4 transition-all"
+                            width="22" height="21" viewBox="0 0 22 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.8969 2.9999L18.9998 10.6977L10.8969 18.3955" stroke="#00BAF2"
+                                stroke-width="4.19118" stroke-linecap="round" stroke-linejoin="round" />
+                            <line x1="2.09559" y1="10.6977" x2="14.6691" y2="10.6977" stroke="#00BAF2"
+                                stroke-width="4.19118" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                </div>
+                <div
+                    class="flex flex-col items-center sm:items-stretch sm:flex-row sm:justify-start w-full sm:w-[72%] gap-4 overflow-hidden">
+                    <div
+                        class="w-[80%] sm:w-[20%] flex justify-start gap-4 sm:gap-0 sm:flex-col sm:justify-center items-center bg-lightNilla rounded-lg p-1 cursor-pointer group hover:bg-btn-signup transition-all duration-300">
+                        <div class="w-24 sm:w-full overflow-hidden rounded-md">
+                            <img class="w-full group-hover:scale-110 transition-all duration-300"
+                                src="assets/asset 45.webp" alt="">
+                        </div>
+                        <p class="text-center text-lg sm:text-sm font-bold text-white py-2">Invest in Stocks</p>
+                    </div>
+                    <div
+                        class="w-[80%] sm:w-[20%] flex justify-start gap-4 sm:gap-0 sm:flex-col sm:justify-center items-center bg-lightNilla rounded-lg p-1 cursor-pointer group hover:bg-btn-signup transition-all duration-300">
+                        <div class="w-24 sm:w-full overflow-hidden rounded-md">
+                            <img class="w-full group-hover:scale-110 transition-all duration-300"
+                                src="assets/asset 46.webp" alt="">
+                        </div>
+                        <p class="text-center text-lg sm:text-sm font-bold text-white py-2">Apply for IPO</p>
+                    </div>
+                    <div
+                        class="w-[80%] sm:w-[20%] flex flex-row justify-start gap-4 sm:gap-0 sm:flex-col sm:justify-center items-center bg-lightNilla rounded-lg p-1 cursor-pointer group hover:bg-btn-signup transition-all duration-300">
+                        <div class="w-full overflow-hidden rounded-md">
+                            <img class="w-24 sm:w-full group-hover:scale-110 transition-all duration-300"
+                                src="assets/asset 47.webp" alt="">
+                        </div>
+                        <p class="w-full text-center text-lg sm:text-sm font-bold text-white py-2">Invest in ETFs</p>
+                    </div>
+                    <div
+                        class="w-[80%] sm:w-[20%] flex justify-start gap-4 sm:gap-0 sm:flex-col sm:justify-center items-center bg-lightNilla rounded-lg p-1 cursor-pointer group hover:bg-btn-signup transition-all duration-300">
+                        <div class="w-full overflow-hidden rounded-md">
+                            <img class="w-24 sm:w-full group-hover:scale-110 transition-all duration-300"
+                                src="assets/asset 48.webp" alt="">
+                        </div>
+                        <p class="w-full text-center text-lg sm:text-sm font-bold text-white py-2">Buy Gold</p>
+                    </div>
+                    <div
+                        class="w-[80%] sm:w-[20%] flex justify-start gap-4 sm:gap-0 sm:flex-col sm:justify-center items-center bg-lightNilla rounded-lg p-1 cursor-pointer group hover:bg-btn-signup transition-all duration-300">
+                        <div class="w-24 sm:w-full overflow-hidden rounded-md">
+                            <img class="w-full group-hover:scale-110 transition-all duration-300"
+                                src="assets/asset 49.webp" alt="">
+                        </div>
+                        <p class="text-center text-sm font-bold text-white py-2">Invest in Mutual Funds</p>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="w-4/5 sm:w[95%] md:w-[85%] lg:w-[75%] xl:w-3/4 flex flex-col sm:flex-row sm:justify-between items-center gap-16">
+                <div class="md:w-[70%] flex flex-col justify-center items-start gap-2">
+                    <img class="w-2/3 pb-3" src="assets/asset 50.webp" alt="">
+                    <p class="text-sm">Best travel solutions with quick ticket bookings, great offers and easy refunds
+                    </p>
+                    <span class="relative text-sm text-btn-signup group cursor-pointer">Learn More
+                        <svg class="absolute w-3 top-0.5 right-0 scale-0 group-hover:scale-100 group-hover:translate-x-4 transition-all"
+                            width="22" height="21" viewBox="0 0 22 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.8969 2.9999L18.9998 10.6977L10.8969 18.3955" stroke="#00BAF2"
+                                stroke-width="4.19118" stroke-linecap="round" stroke-linejoin="round" />
+                            <line x1="2.09559" y1="10.6977" x2="14.6691" y2="10.6977" stroke="#00BAF2"
+                                stroke-width="4.19118" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                </div>
+                <div
+                    class="flex flex-col items-center sm:items-stretch sm:flex-row sm:justify-start width=[72%] gap-4 overflow-hidden">
+                    <div
+                        class="flex flex-row justify-center items-center sm:flex-col sm:justify-start gap-2 sm:w-[30%] bg-lightNilla rounded-lg pl-2 pr-4 pb-2 pt-5 cursor-pointer hover:bg-btn-signup transition-all duration-300">
+                        <img class="w-1/4 sm:w-2/3" src="assets/asset 51.webp" alt="">
+                        <p class="text-md font-bold text-white">Flat 14% Cashback</p>
+                        <span class="text-xs font-bold text-white">With code WELCOMEFLIGHT</span>
+                    </div>
+                    <div
+                        class="flex flex-row justify-center items-center sm:flex-col sm:justify-start gap-2 sm:w-[24%] bg-lightNilla rounded-lg pl-2 pr-4 pb-2 pt-5 cursor-pointer hover:bg-btn-signup transition-all duration-300">
+                        <div class="w-2/5 sm:w-2/3 overflow-hidden rounded-md">
+                            <img class="w-full" src="assets/asset 52.webp" alt="">
+                        </div>
+                        <p class="text-md font-bold text-white ">100% Refund</p>
+                        <span class="text-xs font-bold text-white">With Paytm Cancellation Protect</span>
+                    </div>
+                    <div
+                        class="flex flex-row justify-center items-center sm:flex-col sm:justify-start gap-2 sm:w-[24%] bg-lightNilla rounded-lg pl-2 pr-4 pb-2 pt-5 cursor-pointer hover:bg-btn-signup transition-all duration-300">
+                        <div class="w-2/5 sm:w-2/3 overflow-hidden rounded-md">
+                            <img class="w-full" src="assets/asset 53.webp" alt="">
+                        </div>
+                        <p class="text-md font-bold text-white">Flat 10% Cashback</p>
+                        <span class="text-xs font-bold text-white">With code HAPPYBUS</span>
+                    </div>
+                    <div
+                        class="flex flex-row justify-center items-center sm:flex-col sm:justify-start gap-2 sm:w-[30%] bg-lightNilla rounded-lg pl-2 pr-4 pb-2 pt-5 cursor-pointer hover:bg-btn-signup transition-all duration-300">
+                        <div class="w-2/5 sm:w-2/3 overflow-hidden rounded-md">
+                            <img class="w-full" src="assets/asset 54.webp" alt="">
+                        </div>
+                        <p class="text-md font-bold text-white pt-4">Sanitised Bus Options With TravelSafe+</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Footer Section -->
+        <footer class="w-full py-16">
+            <div class="w-[90%] md:w-[85%] lg:w-[75%] xl:w-4/6 m-auto">
+                <div class="w-full flex justify-center sm:justify-between items-center">
+                    <div class="w-2/3 sm:flex justify-start items-center gap-2 hidden">
+                        <p class="text-xl font-bold w-[40%]">Download Paytm App to pay from anywhere</p>
+                        <img class="w-[25%] cursor-pointer" src="assets/asset 57.svg" alt="">
+                        <img class="w-[27%] cursor-pointer" src="assets/asset 58.svg" alt="">
+                    </div>
+                    <div class="w-[10%] flex justify-center sm:justify-between items-center gap-6 sm:gap-3">
+                        <img class="w-7 h-7 cursor-pointer" src="assets/asset 59.svg" alt="">
+                        <img class="w-8 h-6 cursor-pointer" src="assets/asset 60.svg" alt="">
+                        <img class="w-10 h-6 cursor-pointer" src="assets/asset 61.svg" alt="">
+                    </div>
+                </div>
+                <hr class="border-1 border-[#D2D5D6] my-4 sm:my-12">
+                <div class="flex flex-col justify-center items-center gap-5 mb-6">
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <img class="w-3" src="assets/asset 62.svg" alt="">
+                        <span class="text-sm text-[#555650] font-semibold ">Investors Relations</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <img class="w-3" src="assets/asset 62.svg" alt="">
+                        <span class="text-sm text-[#555650] font-semibold ">More about Paytm</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <img class="w-3" src="assets/asset 62.svg" alt="">
+                        <span class="text-sm text-[#555650] font-semibold ">Company</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <span class="text-sm text-[#555650] font-semibold ">Career</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <img class="w-3" src="assets/asset 62.svg" alt="">
+                        <span class="text-sm text-[#555650] font-semibold ">Recharge & pay bills</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <img class="w-3" src="assets/asset 62.svg" alt="">
+                        <span class="text-sm text-[#555650] font-semibold ">Pay Loan EMI, Insurance Premium & Education
+                            Fee</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <img class="w-3" src="assets/asset 62.svg" alt="">
+                        <span class="text-sm text-[#555650] font-semibold ">Book Travel & Entertainment</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <img class="w-3" src="assets/asset 62.svg" alt="">
+                        <span class="text-sm text-[#555650] font-semibold ">Investments & Miscellaneous</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <img class="w-3" src="assets/asset 62.svg" alt="">
+                        <span class="text-sm text-[#555650] font-semibold ">Loan & Credit Cards</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                    <div class="flex justify-center items-center gap-2 w-full">
+                        <img class="w-3" src="assets/asset 62.svg" alt="">
+                        <span class="text-sm text-[#555650] font-semibold ">Financial Tools & Calculators</span>
+                        <div class="flex-1 border-1 border-[#D2D5D6] mt-3"></div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="flex justify-center md:hidden">
+            <span class="text-sm m-auto">Copyright &copy; 2025. Paytm all rights reserved</span>
+        </div>
+        <div class="w-full h-2 bg-btn-signup">
+        </div>
+        <div class="w-full h-2 bg-btn-signin">
+        </div>
+
+    </div>
+
+</body>
+
+</html>
